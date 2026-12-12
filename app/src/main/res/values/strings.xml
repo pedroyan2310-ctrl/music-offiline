@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minhas Músicas</string>
+    <string name="no_song_playing">Nenhuma música tocando</string>
+    <string name="no_songs_found">Nenhuma música encontrada no aparelho.\nBaixe algumas músicas e abra o app novamente.</string>
+    <string name="play_pause">Tocar/Pausar</string>
+    <string name="next">Próxima</string>
+    <string name="previous">Anterior</string>
+    <string name="shuffle">Aleatório</string>
+    <string name="repeat">Repetir</string>
+</resources>
